@@ -1,0 +1,12 @@
+name = "student-api"
+main = "src/index.js"
+compatibility_date = "2024-05-24"
+
+[vars]
+ADMIN_SECRET = "admin-secret-password-123"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "student-db"
+database_id = "c7af5fa4-a330-4cd6-9682-fd21d4ed082b"
+migrations_dir = "db"
